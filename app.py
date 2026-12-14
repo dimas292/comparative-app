@@ -108,7 +108,7 @@ def detail_table(results: list[tuple[DetectionResult, float]]) -> pd.DataFrame:
 # Sidebar: pengaturan
 # ---------------------------------------------------------------------------
 with st.sidebar:
-    st.header("Settings", icon=":material/settings:")
+    st.header("Settings")
 
     models_dir_text = st.text_input(
         "Folder model",

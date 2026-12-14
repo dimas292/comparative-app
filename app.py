@@ -269,10 +269,6 @@ st.dataframe(
         "FPS": st.column_config.NumberColumn(format="%.1f"),
     },
 )
-st.caption(
-    "Waktu diukur di perangkat yang menjalankan aplikasi ini, jadi bisa berbeda dari FPS saat "
-    "validasi/training (misalnya di GPU). FPS dihitung dari total waktu preprocess + inferensi + postprocess."
-)
 
 # ---- Grafik ---------------------------------------------------------------
 g1, g2 = st.columns(2)
